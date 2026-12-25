@@ -19,7 +19,7 @@ We focus on software that launches in milliseconds, runs cleanly on modest hardw
 
 | Project | Description | Stack | Status |
 | :--- | :--- | :--- | :--- |
-| **[ProcRay](https://github.com/ring3labs/procray)** | Zero-bloat Windows process, hardware (GPU / SSD / HDD / Net), file-lock & TCP/UDP port X-ray. Single ~940 KB native binary with frameless Dark/Light UI, customizable widgets, Settings, SHA-256 auto-updater, CLI, and built-in MCP server. | C++20 · Win32 · WebView2 | `v1.3` |
+| **[ProcRay](https://github.com/ring3labs/procray)** | Zero-bloat Windows process, hardware (GPU / SSD / HDD / Net / °C), file-lock & TCP/UDP port X-ray. Single ~992 KB native binary with frameless Dark/Light UI, 10 customizable widgets, Settings, localized SHA-256 auto-updater with notifications, CLI, and built-in MCP server. | C++20 · Win32 · WebView2 | `v1.4` |
 
 ---
 
